@@ -65,4 +65,16 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-10. 
+10. Lo siguiente que nos pedirá es leer los términos de uso para el Moodle en local. Los leemos por si tenemos cualquier duda y continuamos con la instalación.
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+11. En el siguiente paso nos saldrá todos los fallos que nos han ocurrido durante la instalación. arreglar lo de dentro de la carpeta moodle_molinaeric
+
+12. recargar y arreglar el archivo php dentro de la carpeta de Xampp.
+
+13. continuar arreglando el archivo php. reiniciamos los servicios de xampp y comenzamos a instalar.
+
+14. 
