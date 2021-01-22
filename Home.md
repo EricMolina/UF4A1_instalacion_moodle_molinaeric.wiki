@@ -41,4 +41,17 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-6. 
+6. Una vez hecho todos los pasos anteriores, buscamos en nuestro navegador la página “localhost./moodle_molinaeric”, que es la carpeta donde hemos descomprimido el Moodle local y nos tiene que aparecer esto. Hacemos clic en “Vamos a ello” y proseguimos con la instalación. Lo primero que tenemos que seleccionar es el idioma en el que queremos instalar Moodle.
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+7. En el siguiente paso nos pedirá la carpeta donde tenemos instalada la base de datos, ya que las demás direcciones no nos permite cambiarlas. En mi caso, la base de datos la tengo localizada en "G:\SMX2\Xampp\mysql\data\moodle_molinaeric".
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+8. 
+
