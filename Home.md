@@ -47,11 +47,16 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-7. En el siguiente paso nos pedirá la carpeta donde tenemos instalada la base de datos, ya que las demás direcciones no nos permite cambiarlas. En mi caso, la base de datos la tengo localizada en "G:\SMX2\Xampp\mysql\data\moodle_molinaeric".
+7. En el siguiente paso nos pedirá la carpeta donde tenemos instalada la base de datos, ya que las demás direcciones no nos permite cambiarlas. En mi caso, la base de datos la tengo localizada en "G:\SMX2\Xampp\mysql\data\moodle_molinaeric". Le damos a siguiente y esperamos a que se configure todo.
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
 width="60%" height="60%"
 </p>
 
-8. 
+8. En el siguiente paso de la instalación tendremos que decir que tipo de base de datos estamos utilizando, en mi caso y en el vuestro, MYSQL nativo, ya que estamos utilizando los servicios de la aplicación Xampp.
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
 
+9. 
