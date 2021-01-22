@@ -17,5 +17,16 @@ Cabe recalcar que la documentación oficial de Moodle en local sólo está dispo
 width="60%" height="60%"
 </p>
 
-
 2. Para continuar con la instalación, nos hace falta utilizar la aplicación "Xampp". La instalación de esta aplicación ya la he documentado en un anterior repositorio, el cual puedes encontrar aquí (https://github.com/EricMolina/UF3A4-wordpress-EricMolina/wiki). Está explicada junto a la instalación de WordPress, por si es de utilidad.
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+3. Lo siguiente que tenemos que hacer es descomprimir el archivo descargado de la página oficial de Moodle en una carpeta que hayamos creado posteriormente dentro de la carpeta de la aplicación de Xampp llamada "htdocs".
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+4. 
