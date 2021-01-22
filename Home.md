@@ -16,3 +16,6 @@ Cabe recalcar que la documentación oficial de Moodle en local sólo está dispo
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
 width="60%" height="60%"
 </p>
+
+
+2. Para continuar con la instalación, nos hace falta utilizar la aplicación "Xampp". La instalación de esta aplicación ya la he documentado en un anterior repositorio, el cual puedes encontrar aquí ([https://github.com/EricMolina/UF3A4-wordpress-EricMolina/wiki](Instalación Xampp y WordPress))
