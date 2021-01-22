@@ -11,7 +11,7 @@ Los requisitos para comenzar con la instalación son:
 > 1. 500MB de espacio disponible.
 
 Cabe recalcar que la documentación oficial de Moodle en local sólo está disponible en el idioma Inglés.
-1. Para comenzar con la instalación de Moodle en local, primero que debemos hacer es descargar el archivo de Moodle local desde la página web oficial, en mi caso, he instalado la versión 3.10.1 versión usuario, ya que existe una variación llamada "developer", la cual no queremos.
+1. Para comenzar con la instalación de Moodle en local, primero que debemos hacer es descargar el archivo de Moodle local desde la página web oficial, en mi caso, he instalado la versión 3.10.1 versión usuario, ya que existe una variación llamada "developer", la cual no queremos. El archivo lo encontraréis en las descargas de la página oficial (https://download.moodle.org/).
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
 width="60%" height="60%"
