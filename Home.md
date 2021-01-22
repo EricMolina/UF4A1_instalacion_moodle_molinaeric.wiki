@@ -35,7 +35,7 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-5. Lo que debemos hacer ahora es una base de datos MySQL para la instalación de Moodle. Para hacer esto, hacemos clic en “Admin” en el módulo de MySQL. Una vez dentro de la base de datos MySQL, tenemos que hacer clic en el botón de arriba llamado “Base de datos” y crear una nueva Base de datos. Introducimos un nombre, en mi caso TestWeb, y la creamos.
+5. Lo que debemos hacer ahora es una base de datos MySQL para la instalación de Moodle. Para hacer esto, hacemos clic en “Admin” en el módulo de MySQL. Una vez dentro de la base de datos MySQL, tenemos que hacer clic en el botón de arriba llamado “Base de datos” y crear una nueva Base de datos. Introducimos un nombre, en mi caso TestWeb, y la creamos con el mismo nombre que le hayamos puesto a la carpeta del moodle en la carpeta de "htdocs".
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
 width="60%" height="60%"
