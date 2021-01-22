@@ -29,4 +29,16 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-4. 
+4. Lo cuarto que debemos hacer es abrir como administradores la aplicación de Xampp e instalar los servicios de Apache y MYSQL. Una vez instalados, los ejecutamos. Cuando estén ejecutados, vamos a nuestro navegador y escribimos "localhost". Si nos aparece información sobre Xampp, estará instalado correctamente.
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+5. Lo que debemos hacer ahora es una base de datos MySQL para la instalación de Moodle. Para hacer esto, hacemos clic en “Admin” en el módulo de MySQL. Una vez dentro de la base de datos MySQL, tenemos que hacer clic en el botón de arriba llamado “Base de datos” y crear una nueva Base de datos. Introducimos un nombre, en mi caso TestWeb, y la creamos.
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+6. 
