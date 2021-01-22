@@ -18,4 +18,4 @@ width="60%" height="60%"
 </p>
 
 
-2. Para continuar con la instalación, nos hace falta utilizar la aplicación "Xampp". La instalación de esta aplicación ya la he documentado en un anterior repositorio, el cual puedes encontrar aquí [https://github.com/EricMolina/UF3A4-wordpress-EricMolina/wiki](Instalación Xampp y WordPress)
+2. Para continuar con la instalación, nos hace falta utilizar la aplicación "Xampp". La instalación de esta aplicación ya la he documentado en un anterior repositorio, el cual puedes encontrar aquí (https://github.com/EricMolina/UF3A4-wordpress-EricMolina/wiki). Está explicada junto a la instalación de WordPress, por si es de utilidad.
