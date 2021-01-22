@@ -59,4 +59,10 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-9. 
+9. El paso que viene ahora es configurar pequeños detalles para que la base de datos y la aplicación Moodle estén totalmente conectados. El "servidor de la base de datos" lo dejamos como "localhost", el "nombre de la base de datos" será el nombre que hemos puesto en nuestra base de datos, en mi caso "moodle_molinaeric". El "usuario de la base de datos" lo dejamos como "root" y lo demás lo dejamos tal cual nos viene por defecto.
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+width="60%" height="60%"
+</p>
+
+10. 
