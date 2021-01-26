@@ -71,10 +71,10 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-11. En el siguiente paso nos saldrá todos los fallos que nos han ocurrido durante la instalación. arreglar lo de dentro de la carpeta moodle_molinaeric
+11. En el siguiente paso nos saldrá todos los fallos que nos han ocurrido durante la instalación. Xampp/htdocs/moodle_molinaeric/config.php y cambiar mysql por mariadb
 
-12. recargar y arreglar el archivo php dentro de la carpeta de Xampp.
+12. recargar y arreglar el archivo php dentro de la carpeta de Xampp. Xampp/php/php.ini . añadir "extension=php_intl.dll" y descomentar el "extension=intl"
 
-13. continuar arreglando el archivo php. reiniciamos los servicios de xampp y comenzamos a instalar.
+13. continuar arreglando el archivo php. Escribir "en_utf8" y descomentar "intl.error_level= E_WARNING". Reiniciamos los servicios de xampp y comenzamos a instalar.
 
-14. 
+14. Al comenzar a instalar el Moodle, nos saldrá un error que se soluciona de la siguiente manera; entramos en la carpeta de los archivos de moodle local, abrimos el archivo "version.php" y copiamos la versión que aparece en la zona inferior. Lo siguiente es dirigirnos a la base de datos 
