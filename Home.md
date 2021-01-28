@@ -89,43 +89,43 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-14. Al comenzar a instalar el Moodle, nos saldrá un error que se soluciona de la siguiente manera; entramos en la carpeta de los archivos de moodle local, abrimos el archivo "version.php" y copiamos la versión que aparece en la zona inferior. Lo siguiente es dirigirnos a la base de datos 
+14. Al comenzar a instalar el Moodle, no nos aparecerá absolutamente nada. A los 10 minutos, nos comenzará a salir un montón de textos mostrando "éxito" sin parar. Esto puede llegar a tardar severos minutos, tenga paciencia.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_14.JPG"
 width="60%" height="60%"
 </p>
 
-15. -
+15. Cuando ya hayan acabado de aparecer todos los textos, le damos al botón de "Continuar" para proseguir con la instalación.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_15.JPG"
 width="60%" height="60%"
 </p>
 
-16. -
+16. Este es un punto crucial para nuestra instalación de Moodle, ya que en este apartado especificaremos todos los detalles que necesitaremos para que nuestro Moodle funcione como nosotros queremos. Como yo solo lo estoy instalando para realizar esta documentación, rellenaré los campos obligatorios (marcados con una exclamación roja) y continuaré con la instalación.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_16.JPG"
 width="60%" height="60%"
 </p>
 
-17. -
+17. Si al continuar con la instalación le ha salido un error y no le carga absolutamente nada del Moodle local, continúe con este paso. Si lo siguiente que le pide es iniciar sesión, vaya al siguiente paso. Para corregir este error debemos editar el archivo "index.php" localizado en la ruta "Xampp/htdocs/moodle_molinaeric/admin/index.php". Abrimos el archivo con un editor de texto, nos dirigimos a la línea 731 y escribimos dos barras (//) en la parte izquierda de la línea. Guardamos los cambios hechos y cerramos el editor de texto.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_17.JPG"
 width="60%" height="60%"
 </p>
 
-18. -
+18. Ya teniendo todo esto hecho, escribimos en nuestro buscador "localhost/moodle_molinaeric/login/index.php". Introducimos las credenciales escritas anteriormente y nos debe dejar entrar a nuestro Moodle local sin problema alguno.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_18.JPG"
 width="60%" height="60%"
 </p>
 
-19. -
+19. En este punto debemos decir cómo se llama nuestro Moodle local, en mi caso lo he llamado "Moodle SMX MP8". Guardamos los valores introducidos y ya podemos editar a nuestro gusto el Moodle local.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_19.JPG"
 width="60%" height="60%"
 </p>
 
-20. -
+20. Llegados a este punto, ya tenemos instalado totalmente el Moodle en local. Para cerrarlo, simplemente cerramos los servicios del Xampp y cerramos el Xampp. Para volver a abrir el Moodle y poder editarlo, abrimos el Xampp como administradores, ejecutamos los dos servicios que necesitamos e introducimos la dirección en nuestro navegador para poder iniciar sesión (localhost/moodle_molinaeric/login/index.php). Espero que esta guía os haya servido y que recurráis a ella cuando un amigo vuestro necesite instalar Moodle en local.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_20.JPG"
 width="60%" height="60%"
