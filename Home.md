@@ -71,7 +71,7 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-11. En el siguiente paso nos saldrá todos los fallos que nos han ocurrido durante la instalación. Xampp/htdocs/moodle_molinaeric/config.php y cambiar mysql por mariadb
+11. En el siguiente paso nos saldrá todos los fallos que nos han ocurrido durante la instalación. Lo que debemos hacer es acceder al archivo localizado en los archivos de Xampp en la siguiente ruta "Xampp/htdocs/moodle_molinaeric/config.php". Lo abrimos con un editor de texto, buscamos la línea 7 y reemplazamos manualmente la palabra "mysql" por "mariadb". Guardamos el archivo recién modificado, nos dirigimos a la parte inferior del todo de la página web y recargamos para ver si ese fallo sigue activo. Si no lo está, continuamos con la instalación.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_11.JPG"
 width="60%" height="60%"
