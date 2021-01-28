@@ -77,7 +77,8 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-12. recargar y arreglar el archivo php dentro de la carpeta de Xampp. Xampp/php/php.ini . añadir "extension=php_intl.dll" y descomentar el "extension=intl"
+12. Una vez recargada la página, nos aparecerá otro error con el nombre "php_extension". Para arreglar este fallo debemos editar el archivo que está dentro de los archivos de Xampp, ubicado en la localización "Xampp/php/php.ini". Abrimos el archivo con un editor de texto, nos dirigimos a la línea 913, añadimos la línea "extension=php_intl.dll" y descomentamos la línea 922 quitando el punto y coma (;).
+recargar y arreglar el archivo php dentro de la carpeta de Xampp. Xampp/php/php.ini . añadir "extension=php_intl.dll" y descomentar el "extension=intl"
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_12.JPG"
 width="60%" height="60%"
