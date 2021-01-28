@@ -77,14 +77,13 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-12. Una vez recargada la página, nos aparecerá otro error con el nombre "php_extension". Para arreglar este fallo debemos editar el archivo que está dentro de los archivos de Xampp, ubicado en la localización "Xampp/php/php.ini". Abrimos el archivo con un editor de texto, nos dirigimos a la línea 913, añadimos la línea "extension=php_intl.dll" y descomentamos la línea 922 quitando el punto y coma (;).
-recargar y arreglar el archivo php dentro de la carpeta de Xampp. Xampp/php/php.ini . añadir "extension=php_intl.dll" y descomentar el "extension=intl"
+12. Una vez recargada la página, nos aparecerá otro error con el nombre "php_extension". Para arreglar este fallo debemos editar el archivo que está dentro de los archivos de Xampp, ubicado en la localización "Xampp/php/php.ini". Abrimos el archivo con un editor de texto, nos dirigimos a la línea 913, añadimos la línea "extension=php_intl.dll" y descomentamos la línea 922 quitando el punto y coma (;). Guardamos y continuamos con el siguiente paso.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_12.JPG"
 width="60%" height="60%"
 </p>
 
-13. continuar arreglando el archivo php. Escribir "en_utf8" y descomentar "intl.error_level= E_WARNING". Reiniciamos los servicios de xampp y comenzamos a instalar.
+13. Ahora, sin salirnos del archivo "php.ini", nos dirigimos a la línea 1027, escribimos "en_utf8" después de "intl.default_locale=" y descomentamos la línea 1031 eliminando el punto y coma (;). Después de haber realizado estos cambios, guardamos los cambios, cerramos el editor de texto y reiniciamos los servicios de Xampp. Una vez vueltos a iniciar, recargamos la página web y ahora nos dejará continuar con la instalación sin problemas.
 <p align="center">
 <img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_13.JPG"
 width="60%" height="60%"
