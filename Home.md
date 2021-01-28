@@ -13,13 +13,13 @@ Los requisitos para comenzar con la instalación son:
 Cabe recalcar que la documentación oficial de Moodle en local sólo está disponible en el idioma Inglés.
 1. Para comenzar con la instalación de Moodle en local, primero que debemos hacer es descargar el archivo de Moodle local desde la página web oficial, en mi caso, he instalado la versión 3.10.1 versión usuario, ya que existe una variación llamada "developer", la cual no queremos. El archivo lo encontraréis en las descargas de la página oficial (https://download.moodle.org/).
 <p align="center">
-<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+<img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_01.JPG"
 width="60%" height="60%"
 </p>
 
 2. Para continuar con la instalación, nos hace falta utilizar la aplicación "Xampp". La instalación de esta aplicación ya la he documentado en un anterior repositorio, el cual puedes encontrar aquí (https://github.com/EricMolina/UF3A4-wordpress-EricMolina/wiki). Está explicada junto a la instalación de WordPress, por si es de utilidad.
 <p align="center">
-<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+<img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_02.JPG"
 width="60%" height="60%"
 </p>
 
