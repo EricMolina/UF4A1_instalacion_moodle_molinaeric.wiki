@@ -19,7 +19,7 @@ width="60%" height="60%"
 
 2. Para continuar con la instalación, nos hace falta utilizar la aplicación "Xampp". La instalación de esta aplicación ya la he documentado en un anterior repositorio, el cual puedes encontrar aquí (https://github.com/EricMolina/UF3A4-wordpress-EricMolina/wiki). Está explicada junto a la instalación de WordPress, por si es de utilidad.
 <p align="center">
-<img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_02.JPG"
+<img src="https://github.com/EricMolina/UF4A1_instalacion_moodle_molinaeric/blob/main/moodle_02.jpg"
 width="60%" height="60%"
 </p>
 
