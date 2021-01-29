@@ -1,4 +1,4 @@
-<H1 align="center"> Documentación para instalar Moodle en local </H1>
+<H1 align="center"> Documentación para instalar Moodle en local </H1
 <H2 align="center"> Guía para Sistema Operativo de Windows 10 64 bits </H2>
 <H3 align="center"> UF4A1-moodle-EricMolina </H3>
 
